@@ -2,6 +2,11 @@
 
 A simple and responsive restaurant website hosted on AWS EC2.
 
+
+## Live Demo
+Visit the live website:
+http://13.54.146.199
+
 ## Project Overview
 This project is a restaurant website created for Hotel Jagdamb.
 It displays food items, images and prices in a user-friendly menu.
